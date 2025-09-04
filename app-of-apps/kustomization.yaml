@@ -1,0 +1,10 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:
+  rhtap/gitops: RHDHPAI-581-test2
+  janus-idp.io/tekton: RHDHPAI-581-test2
+  backstage.io/kubernetes-id: RHDHPAI-581-test2
+  backstage.io/kubernetes-namespace: RHDHPAI-581-test2
+  app.kubernetes.io/part-of: RHDHPAI-581-test2
+resources:
+  - application-dev.yaml
